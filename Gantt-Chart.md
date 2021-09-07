@@ -1,9 +1,9 @@
-# Project Description
+## Project Description
 URL: [https://github.com/wilsonleong/Gantt](https://github.com/wilsonleong/Gantt)
 
-# Project Kanban Board
+## Project Kanban Board
 URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilsonleong/Gantt/projects/1)
 
-# Example Output
+## Example Output
 Here is the Gantt chart generated:
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output.png)
