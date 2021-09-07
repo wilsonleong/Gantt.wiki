@@ -1,1 +1,2 @@
-Welcome to the Gantt wiki!
+Example Output
+URL: [https://github.com/wilsonleong/Gantt/wiki/Gantt-Chart](https://github.com/wilsonleong/Gantt/wiki/Gantt-Chart)
