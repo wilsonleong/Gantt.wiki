@@ -5,5 +5,8 @@ URL: [https://github.com/wilsonleong/Gantt](https://github.com/wilsonleong/Gantt
 URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilsonleong/Gantt/projects/1)
 
 ## Example Output
-Here is the Gantt chart generated: (dummy project issues data)
+Backlog (dummy project issues data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output.png)
+
+Product Roadmap
+(work in progress)
