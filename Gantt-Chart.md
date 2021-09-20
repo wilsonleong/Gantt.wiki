@@ -6,7 +6,7 @@ URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilson
 
 ## Example Output
 ### Backlog (dummy project issues data)
-![](https://github.com/wilsonleong/Gantt/blob/main/output/output.png)
+![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
 ### Product Roadmap
-(work in progress)
+![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
