@@ -5,8 +5,8 @@ URL: [https://github.com/wilsonleong/Gantt](https://github.com/wilsonleong/Gantt
 URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilsonleong/Gantt/projects/1)
 
 ## Example Output
-### Backlog (dummy data)
+### Backlog (dummy project issues data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
-### Product Roadmap (dummy data)
+### Product Roadmap (based on the same set of dummy project issues data above)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
