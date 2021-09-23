@@ -1,6 +1,3 @@
-## Project Description
-URL: [https://github.com/wilsonleong/Gantt](https://github.com/wilsonleong/Gantt)
-
 #Gantt #ProjectManagement #Roadmap #Timeline
 #Python #pandas #matplotlib
 
