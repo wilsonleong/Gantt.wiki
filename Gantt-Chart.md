@@ -18,7 +18,7 @@ URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilson
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
 ### Product Roadmap 1 (based on the same set of dummy project issues data in the backlog above)
-![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap_roadmap.png)
+![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
 
 ### Product Roadmap 2 (based on the same set of dummy project issues data in the backlog above)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
