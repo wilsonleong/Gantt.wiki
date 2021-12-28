@@ -13,14 +13,14 @@ This script generates a Gantt chart for timelines and roadmapping based on the l
 ## Project Kanban Board
 URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilsonleong/Gantt/projects/1)
 
+### Product Roadmap
+![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
+
 ## Example Output
 ### Backlog (dummy project issues data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
-### Product Roadmap 1 (based on the same set of dummy project issues data in the backlog above)
-![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
-
-### Product Roadmap 2 (based on the same set of dummy project issues data in the backlog above)
+### Product Roadmap (based on the same set of dummy project issues data in the backlog above)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
 
 ### Backlog with each App in separate swim lane (dummy project issues data)
