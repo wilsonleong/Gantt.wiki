@@ -1,7 +1,8 @@
 This page explains the parameters in the config.json file
 
 `
-    "InputFile": {
+    "InputFile": 
+{
         "FilePath": "sample issues2.xlsx",
         "NoOfRowsToSkip": 0,
 
