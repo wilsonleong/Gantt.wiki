@@ -3,8 +3,9 @@
 * _Italic_ = optional
 
 # InputFile
-* FilePath: enter the file name, e.g. "sample issues2.xlsx"
-* NoOfRowsToSkip: number of rows to skip at the beginning of the file. If the first row is column header, enter 0.
+This section configures the source file.
+* FilePath: Enter the file name of the input file, e.g. "sample issues2.xlsx"
+* NoOfRowsToSkip: Number of rows to skip at the beginning of the file. If the first row is column header, enter 0.
 ## ColumnNameMapping
 This section maps the data fields on your input file to the standard data fields required for the gantt chart.
 * **Start**: Start date of the horizontal bar on the gantt chart
@@ -16,4 +17,9 @@ This section maps the data fields on your input file to the standard data fields
 * _Ref2_Date_: Reference date 2, e.g. deadline or milestone
 
 # OutputFile
-* **FileName**: enter the file name for the output to be saved 
+This section configures the output file (image) for the gantt chart.
+* **FileName**: enter the file name for the output to be saved, e.g. "roadmap.png"
+* **WidthInInch**: enter the width in inches, e.g. 12
+* **HeightInInch**: enter the height in inches, e.g. 10
+* **DotsPerInch**: enter the DPI number, .e.g. 150
+
