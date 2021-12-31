@@ -80,10 +80,10 @@ This subsection configures the vertical reference lines at the chart level (inde
 * **Alpha**: Enter the transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
 
 ### ChartRefLine
-This subsection applies configurations across all reference lines 1-5 above.
-* Position
-* FontSize
-* VerticalAlignment
+This subsection applies configurations for the reference line display text across all reference lines 1-5 above.
+* **Position**: Enter the shift in vertical position from the default position `0` right above the x-axis. Note that the chart is inverted, so a negative number will shift the text upwards, and a positive number will shift the text downwards.
+* **FontSize**: Enter the font size, e.g. `6`.
+* **VerticalAlignment**: Enter the vertical alignment `"top"` / `"center"` / `"bottom"`. Note that the chart is inverted, so `"top"` will actually place the text to align at the bottom.
 
 ### GreyOutPeriod1, GreyOutPeriod2, GreyOutPeriod3
 This subsection configures any shaded area to grey out notable periods such as Christmas, Chinese New Year, long period of absence / thin resources, change freezes, etc.
