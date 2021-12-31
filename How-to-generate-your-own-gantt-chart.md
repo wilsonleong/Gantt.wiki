@@ -1,4 +1,5 @@
 # Steps
+To generate the gantt chart using your own input file and configurations, follow these steps:
 1. Download the sample input xlsx file (sample issues2.xlsx)
 2. Download the sample config json file (config.json)
 3. Download the source code PY files (gantt.py, data.py, chart.py)
@@ -58,3 +59,13 @@ This subsection configures how to aggregate the data, if applicable. The `Start 
 * **AggregateBy**: Defines the data field(s) to aggregate by. E.g. `[]` or `["Epic","Theme"]`
 
 ## Chart
+This section configures the output chart.
+* **ChartStartDate**: When you don't want to the chart to display older dates but do not wish to have the data filtered out, you can use this parameter to define when the chart should start. Enter the date in the format `"YYYY-MM-DD"`, e.g. `"2021-01-01"`.
+* **ChartTitle**: Enter the title of the chart, e.g. `"Product Roadmap"`.
+* **ChartLegendBy**: Enter the column name to display in different colours. E.g. `"Category"`.
+* **XAxisMajor_NoOfDays**: The number of days where a subtle vertical line is drawn. Default value is `7`.
+
+
+
+
+
