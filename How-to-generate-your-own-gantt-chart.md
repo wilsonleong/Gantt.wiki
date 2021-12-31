@@ -34,17 +34,11 @@ This section configures the output file (image) for the gantt chart.
 
 ## DataSelection
 This section configures the filtering of rows in the input file, if applicable.
-### Filter1
+### Filter1, Filter2, Filter3
 * **IsActive**: Defines whether this filter is active or not. Enter `true` or `false`.
 * **ColName**: Defines which column to apply the filter on. E.g. `"Status"`
 * **Type**: Defines whether to include or exclude. Enter `"Include"` or "`Exclude"`.
 * **Values**: Enter values to include/exclude. E.g. `["Completed","Not Started"]`
-
-### Filter 2
-(same as above)
-
-### Filter 3
-(same as above)
 
 ### Aggregation
 This subsection configures how to aggregate the data, if applicable. The `Start Date`, `End Date`, and `Percentage Completed` columns will be aggregated, and the task name will be taken from the field to be aggregated by.
@@ -60,12 +54,22 @@ This subsection configures how to aggregate the data, if applicable. The `Start 
 
 ## Chart
 This section configures the output chart.
-* **ChartStartDate**: When you don't want to the chart to display older dates but do not wish to have the data filtered out, you can use this parameter to define when the chart should start. Enter the date in the format `"YYYY-MM-DD"`, e.g. `"2021-01-01"`.
+* **ChartStartDate**: When you don't want the chart to display older dates and yet do not wish to have the data filtered out (e.g. initiatives that have been ongoing for a long time), you can use this parameter to define when the chart should start. Enter the date in the format `"YYYY-MM-DD"`, e.g. `"2021-01-01"`.
 * **ChartTitle**: Enter the title of the chart, e.g. `"Product Roadmap"`.
 * **ChartLegendBy**: Enter the column name to display in different colours. E.g. `"Category"`.
 * **XAxisMajor_NoOfDays**: The number of days where a subtle vertical line is drawn. Default value is `7`.
+* **YAxisDisplayText**: This parameter defines whether to display task name in the Y axis. Enter `true` or `false`.
 
+### RowRef1, RowRef2
+This subsection defines the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
+* **IsActive**: This parameter defines whether to use this Reference Date or not
+* **MarkerStyle**: Enter the marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
+* **MarkerColour**: Enter the colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **MarkerEdgeWidth**: Enter the marker edge width, e.g. `1`.
+* **MarkerSize**: Enter the size of the marker, e.g. `4`.
 
+### ChartRef1, ChartRef2, ChartRef3, ChartRef4, ChartRef5
+This subsection configures the 
 
 
 
