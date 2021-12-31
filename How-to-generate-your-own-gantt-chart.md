@@ -4,7 +4,8 @@ To generate the gantt chart using your own input file, the column names need to 
 * sample input `XLSX` file (sample issues2.xlsx)
 * sample config `JSON` file (config.json)
 * source code `PY` files (gantt.py, data.py, chart.py)
-2. Enter parameters in the config file (see section below)
+2. Ensure your `XLSX` input file has all the required columns described in the [InputFile section > Column name mapping](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart#columnnamemapping) below.
+3. Enter parameters in the config `JSON` file (see section below)
 3. Run gantt.py to generate the output image file (your gantt chart)
 
 # Parameters in config.json
@@ -63,7 +64,7 @@ This section configures the output chart.
 
 ### RowRef1, RowRef2
 This subsection configures the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
-* **IsActive**: Configures whether to use this Reference Date or not.
+* **IsActive**: Configures whether to display the defined Reference Date in the row on the chart.
 * **MarkerStyle**: Marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
 * **MarkerColour**: Colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
 * **MarkerEdgeWidth**: Marker edge width, e.g. `1`.
@@ -71,7 +72,7 @@ This subsection configures the display of Reference Date 1, or the `Ref1_Date` c
 
 ### ChartRef1, ChartRef2, ChartRef3, ChartRef4, ChartRef5
 This subsection configures the vertical reference lines at the chart level (independent of rows).
-* **IsActive**: Configures whether to use this Reference Line or not.
+* **IsActive**: Configures whether to display the defined Reference Line on the chart.
 * **Date**: Date in `"YYYY-MM-DD"` format, e.g. `"2021-12-01"`.
 * **Comment**: Text to be displayed at this date, e.g. `"Wilson joined the team"`.
 * **LineStyle**: Line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
@@ -92,6 +93,6 @@ This subsection configures any shaded area to grey out notable periods such as C
 * **DateTo**: End date of the grey out period in format `"YYYY-MM-DD"`, e.g. `"2022-01-04"`.
 * **Colour**: Colour of the shaded area, e.g. `"grey"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
 * **Alpha**: Transparency ratio between `0` to `1`, e.g. `0.25` for 25% transparency.
-* **DisplayText**: Text to be displayed for this grey out period / shaded area.
+* **DisplayText**: Text to be displayed for this grey out period / shaded area, e.g. `"Christmas"`.
 * **DisplayTextFontSize**: Font size of the text to be displayed, e.g. `6`.
-* **DisplayTextColour**: Colour of the text to be displayed, e.g. `'grey'`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **DisplayTextColour**: Colour of the text to be displayed, e.g. `"grey"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
