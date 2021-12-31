@@ -1,18 +1,10 @@
 This page explains the parameters in the config.json file
 
-`
-    "InputFile": 
-{
-        "FilePath": "sample issues2.xlsx",
-        "NoOfRowsToSkip": 0,
-
-		"ColumnNameMapping": {
-			"Start": "Date Started",
-			"End": "ETA",
-			"ShortDescription": "Task",
-			"Completion": "PctCompleted",
-			"Comment": "Comment",
-			"Ref1_Date": "Planned End Date",
-			"Ref2_Date": null
-		}
-`
+# InputFile
+* FilePath: enter the file name, e.g. "sample issues2.xlsx"
+* NoOfRowsToSkip: number of rows to skip at the beginning of the file. If the first row is column header, enter 0.
+## ColumnNameMapping
+This section maps the data fields on your input file to the standard data fields required for the gantt chart. **Bold **= required, _Italic _= optional
+* **Start**: Start date of the horizontal bar on the gantt chart
+* **End**: End date of the horizontal bar on the gantt chart. It can be left blank.
+* 
