@@ -63,8 +63,8 @@ This section configures the output chart.
 * **YAxisDisplayText**: Defines whether to display task name in the Y axis. Enter `true` or `false`.
 
 ### RowRef1, RowRef2
-This subsection configures the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
-* **IsActive**: Configures whether to display the defined Reference Date in the row on the chart.
+This subsection configures the display of Reference Date 1 / 2, or the `Ref1_Date` / `Ref2_date` column as defined in the InputFile section above.
+* **IsActive**: Configures whether to display the defined Reference Date in the row on the chart. Enter `true` or `false`.
 * **MarkerStyle**: Marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
 * **MarkerColour**: Colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
 * **MarkerEdgeWidth**: Marker edge width, e.g. `1`.
@@ -72,7 +72,7 @@ This subsection configures the display of Reference Date 1, or the `Ref1_Date` c
 
 ### ChartRef1, ChartRef2, ChartRef3, ChartRef4, ChartRef5
 This subsection configures the vertical reference lines at the chart level (independent of rows).
-* **IsActive**: Configures whether to display the defined Reference Line on the chart.
+* **IsActive**: Configures whether to display the defined Reference Line on the chart. Enter `true` or `false`.
 * **Date**: Date in `"YYYY-MM-DD"` format, e.g. `"2021-12-01"`.
 * **Comment**: Text to be displayed at this date, e.g. `"Wilson joined the team"`.
 * **LineStyle**: Line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
