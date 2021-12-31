@@ -13,8 +13,8 @@ This section maps the data fields on your input file to the standard data fields
 * **ShortDescription**: Short description of a task. The display of this field will be trimmed to 50 characters.
 * _Completion_: Percentage completed. This will be displayed on the horizontal bar on the gantt chart.
 * _Comment_: Comment on the task. This will be displayed on the horizontal bar on the gantt chart.
-* _Ref1_Date_: Reference date 1, e.g. deadline or milestone
-* _Ref2_Date_: Reference date 2, e.g. deadline or milestone
+* _Ref1_Date_: Reference date 1, e.g. deadline or milestone. Enter `null` if not applicable
+* _Ref2_Date_: Reference date 2, e.g. deadline or milestone. Enter `null` if not applicable
 
 ## OutputFile
 This section configures the output file (image) for the gantt chart.
@@ -26,4 +26,10 @@ This section configures the output file (image) for the gantt chart.
 ## DataSelection
 This section configures the filtering of rows in the input file (if applicable)
 ### Filter1
-* IsActive
+* IsActive: Defines whether this filter is active or not. Enter `true` or `false`.
+
+### Filter 2
+(same as above)
+
+### Filter 3
+(same as above)
