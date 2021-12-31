@@ -14,7 +14,7 @@ To generate the gantt chart using your own input file, the column names need to 
 
 ## InputFile
 This section configures the source file.
-* FilePath: Enter the file name of the input file, e.g. `"sample issues2.xlsx"`
+* FilePath: File name of the input file, e.g. `"sample issues2.xlsx"`
 * NoOfRowsToSkip: Number of rows to skip at the beginning of the file. If the first row is column header, enter `0`.
 ### ColumnNameMapping
 This section maps the data fields on your input file to the standard data fields required for the gantt chart. Simply enter the corresponding column names on your input file.
@@ -28,10 +28,10 @@ This section maps the data fields on your input file to the standard data fields
 
 ## OutputFile
 This section configures the output file (image) for the gantt chart.
-* **FileName**: enter the file name for the output to be saved, e.g. `"roadmap.png"`
-* **WidthInInch**: enter the width in inches, e.g. `12`
-* **HeightInInch**: enter the height in inches, e.g. `10`
-* **DotsPerInch**: enter the DPI number, .e.g. `150`
+* **FileName**: File name for the output to be saved, e.g. `"roadmap.png"`
+* **WidthInInch**: Width in inches, e.g. `12`
+* **HeightInInch**: Height in inches, e.g. `10`
+* **DotsPerInch**: DPI number, e.g. `150`
 
 ## DataSelection
 This section configures the filtering of rows in the input file, if applicable.
@@ -39,7 +39,7 @@ This section configures the filtering of rows in the input file, if applicable.
 * **IsActive**: Configures whether this filter is active or not. Enter `true` or `false`.
 * **ColName**: Configures which column to apply the filter on. E.g. `"Status"`
 * **Type**: Defines whether to include or exclude. Enter `"Include"` or "`Exclude"`.
-* **Values**: Enter values to include/exclude. E.g. `["Completed","Not Started"]`
+* **Values**: Values to include/exclude. E.g. `["Completed","Not Started"]`
 
 ### Aggregation
 This subsection configures how to aggregate the data, if applicable. The `Start Date`, `End Date`, and `Percentage Completed` columns will be aggregated, and the task name will be taken from the field to be aggregated by.
@@ -56,45 +56,42 @@ This subsection configures how to aggregate the data, if applicable. The `Start 
 ## Chart
 This section configures the output chart.
 * **ChartStartDate**: When you don't want the chart to display older dates and yet do not wish to have the data filtered out (e.g. initiatives that have been ongoing for a long time), you can use this parameter to define when the chart should start. Enter the date in the format `"YYYY-MM-DD"`, e.g. `"2021-01-01"`.
-* **ChartTitle**: Enter the title of the chart, e.g. `"Product Roadmap"`.
-* **ChartLegendBy**: Enter the column name to display in different colours. E.g. `"Category"`.
+* **ChartTitle**: Title of the chart, e.g. `"Product Roadmap"`.
+* **ChartLegendBy**: Column name to group by and display in different colours. E.g. `"Category"`.
 * **XAxisMajor_NoOfDays**: The number of days where a subtle vertical line is drawn. Default value is `7`.
-* **YAxisDisplayText**: This parameter defines whether to display task name in the Y axis. Enter `true` or `false`.
+* **YAxisDisplayText**: Defines whether to display task name in the Y axis. Enter `true` or `false`.
 
 ### RowRef1, RowRef2
 This subsection configures the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
-* **IsActive**: This parameter configures whether to use this Reference Date or not.
-* **MarkerStyle**: Enter the marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
-* **MarkerColour**: Enter the colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
-* **MarkerEdgeWidth**: Enter the marker edge width, e.g. `1`.
-* **MarkerSize**: Enter the size of the marker, e.g. `4`.
+* **IsActive**: Configures whether to use this Reference Date or not.
+* **MarkerStyle**: Marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
+* **MarkerColour**: Colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **MarkerEdgeWidth**: Marker edge width, e.g. `1`.
+* **MarkerSize**: Size of the marker, e.g. `4`.
 
 ### ChartRef1, ChartRef2, ChartRef3, ChartRef4, ChartRef5
 This subsection configures the vertical reference lines at the chart level (independent of rows).
-* **IsActive**: This parameter configures whether to use this Reference Line or not.
-* **Date**: Enter the date in `"YYYY-MM-DD"` format, e.g. `"2021-12-01"`.
-* **Comment**: Enter the text to be displayed at this date, e.g. `"Wilson joined the team"`.
-* **LineStyle**: Enter the line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
-* **Colour**: Enter the colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
-* **LineWidth**: Enter the line width, e.g. `0.5`.
-* **Alpha**: Enter the transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
+* **IsActive**: Configures whether to use this Reference Line or not.
+* **Date**: Date in `"YYYY-MM-DD"` format, e.g. `"2021-12-01"`.
+* **Comment**: Text to be displayed at this date, e.g. `"Wilson joined the team"`.
+* **LineStyle**: Line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
+* **Colour**: Colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **LineWidth**: Line width, e.g. `0.5`.
+* **Alpha**: Transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
 
 ### ChartRefLine
 This subsection applies configurations for the reference line display text across all reference lines 1-5 above.
-* **Position**: Enter the shift in vertical position from the default position `0` right above the x-axis. Note that the chart is inverted, so a negative number will shift the text upwards, and a positive number will shift the text downwards.
-* **FontSize**: Enter the font size, e.g. `6`.
-* **VerticalAlignment**: Enter the vertical alignment `"top"` / `"center"` / `"bottom"`. Note that the chart is inverted, so `"top"` will actually place the text to align at the bottom.
+* **Position**: Shift in vertical position from the default position `0` right above the x-axis. Note that the chart is inverted, so a negative number will shift the text upwards, and a positive number will shift the text downwards.
+* **FontSize**: Font size, e.g. `6`.
+* **VerticalAlignment**: Vertical alignment `"top"` / `"center"` / `"bottom"`. Note that the chart is inverted, so `"top"` will actually place the text to align to the bottom.
 
 ### GreyOutPeriod1, GreyOutPeriod2, GreyOutPeriod3
 This subsection configures any shaded area to grey out notable periods such as Christmas, Chinese New Year, long period of absence / thin resources, change freezes, etc.
-* IsActive
-* DateFrom
-* DateTo
-* Colour
-* Colour
-* Alpha
-* DisplayText
-* DisplayTextFontSize
-* DisplayTextColour
-
-
+* **IsActive**: Configures whether to display the defined grey out period on the chart. Enter `true` or `false`.
+* **DateFrom**: Start date of the grey out period in format `"YYYY-MM-DD"`, e.g. `"2021-12-25"`.
+* **DateTo**: End date of the grey out period in format `"YYYY-MM-DD"`, e.g. `"2022-01-04"`.
+* **Colour**: Colour of the shaded area, e.g. `"grey"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **Alpha**: Transparency ratio between `0` to `1`, e.g. `0.25` for 25% transparency.
+* **DisplayText**: Text to be displayed for this grey out period / shaded area.
+* **DisplayTextFontSize**: Font size of the text to be displayed, e.g. `6`.
+* **DisplayTextColour**: Colour of the text to be displayed, e.g. `'grey'`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
