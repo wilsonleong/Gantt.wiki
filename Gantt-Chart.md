@@ -10,10 +10,9 @@ This script generates a Gantt chart for timelines and roadmapping based on the l
 * Automate my project scheduling
 * Craft neat high-level agile roadmaps
 
-To generate your own gantt chart using my repository, click [here](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart).
-
-## Project Kanban Board
-URL: [https://github.com/wilsonleong/Gantt/projects/1](https://github.com/wilsonleong/Gantt/projects/1)
+## Links
+* To generate your own gantt chart using my repository, click [here](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart).
+* View the project [Kanban Board](https://github.com/wilsonleong/Gantt/projects/1)
 
 ### Product Roadmap
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
