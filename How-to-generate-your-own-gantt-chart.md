@@ -35,8 +35,8 @@ This section configures the output file (image) for the gantt chart.
 ## DataSelection
 This section configures the filtering of rows in the input file, if applicable.
 ### Filter1, Filter2, Filter3
-* **IsActive**: Defines whether this filter is active or not. Enter `true` or `false`.
-* **ColName**: Defines which column to apply the filter on. E.g. `"Status"`
+* **IsActive**: Configures whether this filter is active or not. Enter `true` or `false`.
+* **ColName**: Configures which column to apply the filter on. E.g. `"Status"`
 * **Type**: Defines whether to include or exclude. Enter `"Include"` or "`Exclude"`.
 * **Values**: Enter values to include/exclude. E.g. `["Completed","Not Started"]`
 
@@ -49,7 +49,7 @@ This subsection configures how to aggregate the data, if applicable. The `Start 
 **Aggregated**
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
 
-* **IsActive**: Defines whether to aggregate or not to aggregate. Enter `true` or `false`.
+* **IsActive**: Configures whether to aggregate or not to aggregate. Enter `true` or `false`.
 * **AggregateBy**: Defines the data field(s) to aggregate by. E.g. `[]` or `["Epic","Theme"]`
 
 ## Chart
@@ -61,15 +61,27 @@ This section configures the output chart.
 * **YAxisDisplayText**: This parameter defines whether to display task name in the Y axis. Enter `true` or `false`.
 
 ### RowRef1, RowRef2
-This subsection defines the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
-* **IsActive**: This parameter defines whether to use this Reference Date or not
+This subsection configures the display of Reference Date 1, or the `Ref1_Date` column as defined in the InputFile section above.
+* **IsActive**: This parameter configures whether to use this Reference Date or not.
 * **MarkerStyle**: Enter the marker style, e.g. `"o"`. See https://matplotlib.org/stable/api/markers_api.html for the full list.
 * **MarkerColour**: Enter the colour of the marker, e.g. `"red"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
 * **MarkerEdgeWidth**: Enter the marker edge width, e.g. `1`.
 * **MarkerSize**: Enter the size of the marker, e.g. `4`.
 
 ### ChartRef1, ChartRef2, ChartRef3, ChartRef4, ChartRef5
-This subsection configures the 
+This subsection configures the vertical reference lines at the chart level (independent of rows).
+* **IsActive**: This parameter configures whether to use this Reference Line or not.
+* **Date**: Enter the date in `"YYYY-MM-DD"` format, e.g. `"2021-12-01"`.
+* **Comment**: Enter the text to be displayed at this date, e.g. `"Wilson joined the team"`.
+* **LineStyle**: Enter the line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
+* **Colour**: Enter the colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **LineWidth**: Enter the line width, e.g. `0.5`.
+* **Alpha**: Enter the transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
 
+### ChartRefLine
+This subsection applies configurations across all reference lines 1-5 above.
+* Position
+* FontSize
+* VerticalAlignment
 
 
