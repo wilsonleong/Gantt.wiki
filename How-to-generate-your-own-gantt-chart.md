@@ -1,9 +1,9 @@
 # Steps
 To generate the gantt chart using your own input file and configurations, follow these steps:
 1. Download the files from my repository: https://github.com/wilsonleong/Gantt
-*1a sample input `XLSX` file (sample issues2.xlsx)
-*1b sample config `JSON` file (config.json)
-*1c source code `PY` files (gantt.py, data.py, chart.py)
+* 1a sample input `XLSX` file (sample issues2.xlsx)
+* 1b sample config `JSON` file (config.json)
+* 1c source code `PY` files (gantt.py, data.py, chart.py)
 4. Enter parameters in the config file (see section below)
 5. Run gantt.py to generate the output image file (your gantt chart)
 
