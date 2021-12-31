@@ -4,10 +4,10 @@
 
 # InputFile
 This section configures the source file.
-* FilePath: Enter the file name of the input file, e.g. "sample issues2.xlsx"
-* NoOfRowsToSkip: Number of rows to skip at the beginning of the file. If the first row is column header, enter 0.
+* FilePath: Enter the file name of the input file, e.g. `"sample issues2.xlsx"`
+* NoOfRowsToSkip: Number of rows to skip at the beginning of the file. If the first row is column header, enter `0`.
 ## ColumnNameMapping
-This section maps the data fields on your input file to the standard data fields required for the gantt chart.
+This section maps the data fields on your input file to the standard data fields required for the gantt chart. Simply enter the corresponding column names on your input file.
 * **Start**: Start date of the horizontal bar on the gantt chart
 * **End**: End date of the horizontal bar on the gantt chart. It can be left blank.
 * **ShortDescription**: Short description of a task. The display of this field will be trimmed to 50 characters.
@@ -18,18 +18,18 @@ This section maps the data fields on your input file to the standard data fields
 
 # OutputFile
 This section configures the output file (image) for the gantt chart.
-* **FileName**: enter the file name for the output to be saved, e.g. "roadmap.png"
-* **WidthInInch**: enter the width in inches, e.g. 12
-* **HeightInInch**: enter the height in inches, e.g. 10
-* **DotsPerInch**: enter the DPI number, .e.g. 150
+* **FileName**: enter the file name for the output to be saved, e.g. `"roadmap.png"`
+* **WidthInInch**: enter the width in inches, e.g. `12`
+* **HeightInInch**: enter the height in inches, e.g. `10`
+* **DotsPerInch**: enter the DPI number, .e.g. `150`
 
 # DataSelection
 This section configures the filtering of rows in the input file, if applicable.
 ## Filter1
 * **IsActive**: Defines whether this filter is active or not. Enter `true` or `false`.
-* **ColName**: Defines which column to apply the filter on.
-* **Type**: Defines whether to include or exclude. Enter "Include" or "Exclude".
-* **Values**: Enter values to include/exclude. E.g. ["Completed","Not Started"]
+* **ColName**: Defines which column to apply the filter on. E.g. `"Status"`
+* **Type**: Defines whether to include or exclude. Enter `"Include"` or "`Exclude"`.
+* **Values**: Enter values to include/exclude. E.g. `["Completed","Not Started"]`
 
 ## Filter 2
 (same as above)
@@ -46,7 +46,7 @@ This subsection configures how to aggregate the data, if applicable. The Start D
 ### Aggregated
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
 
-* **IsActive**: Defines whether to aggregate or not to aggregate
+* **IsActive**: Defines whether to aggregate or not to aggregate. Enter `true` or `false`.
 * **AggregateBy**: Defines the data field(s) to aggregate by. E.g. `[]` or `["Epic","Theme"]`
 
 # Chart
