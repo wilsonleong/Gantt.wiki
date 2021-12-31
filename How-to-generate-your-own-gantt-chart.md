@@ -4,7 +4,7 @@ To generate the gantt chart using your own input file, the column names need to 
 * sample input `XLSX` file (sample issues2.xlsx)
 * sample config `JSON` file (config.json)
 * source code `PY` files (gantt.py, data.py, chart.py)
-2. Ensure your `XLSX` input file has all the required columns described in the [Input File > Column name mapping](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart#columnnamemapping) section below.
+2. Ensure your `XLSX` input file has all the required columns described in the [Input File > Column Name Mapping](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart#columnnamemapping) section below.
 3. Enter parameters in the config `JSON` file (see section below)
 3. Run gantt.py to generate the output image file (your gantt chart)
 
