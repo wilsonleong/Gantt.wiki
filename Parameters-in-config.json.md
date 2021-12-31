@@ -24,7 +24,7 @@ This section configures the output file (image) for the gantt chart.
 * **DotsPerInch**: enter the DPI number, .e.g. 150
 
 # DataSelection
-This section configures the filtering of rows in the input file (if applicable)
+This section configures the filtering of rows in the input file, if applicable.
 ## Filter1
 * **IsActive**: Defines whether this filter is active or not. Enter `true` or `false`.
 * **ColName**: Defines which column to apply the filter on.
@@ -36,3 +36,17 @@ This section configures the filtering of rows in the input file (if applicable)
 
 ## Filter 3
 (same as above)
+
+## Aggregation
+This subsection configures how to aggregate the data, if applicable. The Start Date, End Date, and Percentage Completed will be aggregated, and the task name will be taken from the field to be aggregated by.
+
+### Before aggregation
+![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue1_Roadmap.png)
+
+### Aggregated
+![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
+
+* **IsActive**: Defines whether to aggregate or not to aggregate
+* **AggregateBy**: Defines the data field(s) to aggregate by. E.g. `[]` or `["Epic","Theme"]`
+
+# Chart
