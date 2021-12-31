@@ -1,5 +1,5 @@
 # Steps
-To generate the gantt chart using your own input file, the columns need to be mapped, and there are customisations for the charts to be configured. Follow these steps:
+To generate the gantt chart using your own input file, the column names need to be defined, and there are customisations for the charts to be configured. Follow these steps:
 1. Download the files from my repository: https://github.com/wilsonleong/Gantt
 * sample input `XLSX` file (sample issues2.xlsx)
 * sample config `JSON` file (config.json)
