@@ -1,3 +1,11 @@
+# Steps
+1. Download the sample input xlsx file (sample issues2.xlsx)
+2. Download the sample config json file (config.json)
+3. Download the source code PY files (gantt.py, data.py, chart.py)
+4. Enter parameters in the config file (see section below)
+5. Run gantt.py to generate the output image file (your gantt chart)
+
+# Parameters in config.json
 * This page explains the parameters in the config.json file
 * **Bold** = required field
 * _Italic_ = optional
