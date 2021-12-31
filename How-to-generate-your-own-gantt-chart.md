@@ -84,4 +84,16 @@ This subsection applies configurations across all reference lines 1-5 above.
 * FontSize
 * VerticalAlignment
 
+### GreyOutPeriod1, GreyOutPeriod2, GreyOutPeriod3
+This subsection configures any shaded area to grey out notable periods such as Christmas, Chinese New Year, long period of absence / thin resources, change freezes, etc.
+* IsActive
+* DateFrom
+* DateTo
+* Colour
+* Colour
+* Alpha
+* DisplayText
+* DisplayTextFontSize
+* DisplayTextColour
+
 
