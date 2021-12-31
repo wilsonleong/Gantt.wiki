@@ -23,3 +23,7 @@ This section configures the output file (image) for the gantt chart.
 * **HeightInInch**: enter the height in inches, e.g. 10
 * **DotsPerInch**: enter the DPI number, .e.g. 150
 
+## DataSelection
+This section configures the filtering of rows in the input file (if applicable)
+### Filter1
+* IsActive
