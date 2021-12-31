@@ -9,7 +9,7 @@ To generate the gantt chart using your own input file, the column names need to 
 3. Run `gantt.py` to generate the output image file (your gantt chart)
 
 # Parameters in config.json
-* This page explains the parameters in the config.json file
+* This page explains the parameters in the `config.json` file
 * **Bold** = required field
 * _Italic_ = optional
 
