@@ -2,11 +2,11 @@
 * **Bold** = required field
 * _Italic_ = optional
 
-## InputFile
+# InputFile
 This section configures the source file.
 * FilePath: Enter the file name of the input file, e.g. "sample issues2.xlsx"
 * NoOfRowsToSkip: Number of rows to skip at the beginning of the file. If the first row is column header, enter 0.
-### ColumnNameMapping
+## ColumnNameMapping
 This section maps the data fields on your input file to the standard data fields required for the gantt chart.
 * **Start**: Start date of the horizontal bar on the gantt chart
 * **End**: End date of the horizontal bar on the gantt chart. It can be left blank.
@@ -16,20 +16,23 @@ This section maps the data fields on your input file to the standard data fields
 * _Ref1_Date_: Reference date 1, e.g. deadline or milestone. Enter `null` if not applicable
 * _Ref2_Date_: Reference date 2, e.g. deadline or milestone. Enter `null` if not applicable
 
-## OutputFile
+# OutputFile
 This section configures the output file (image) for the gantt chart.
 * **FileName**: enter the file name for the output to be saved, e.g. "roadmap.png"
 * **WidthInInch**: enter the width in inches, e.g. 12
 * **HeightInInch**: enter the height in inches, e.g. 10
 * **DotsPerInch**: enter the DPI number, .e.g. 150
 
-## DataSelection
+# DataSelection
 This section configures the filtering of rows in the input file (if applicable)
-### Filter1
-* IsActive: Defines whether this filter is active or not. Enter `true` or `false`.
+## Filter1
+* **IsActive**: Defines whether this filter is active or not. Enter `true` or `false`.
+* **ColName**: Defines which column to apply the filter on.
+* **Type**: Defines whether to include or exclude. Enter "Include" or "Exclude".
+* **Values**: Enter values to include/exclude. E.g. ["Completed","Not Started"]
 
-### Filter 2
+## Filter 2
 (same as above)
 
-### Filter 3
+## Filter 3
 (same as above)
