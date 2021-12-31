@@ -1,5 +1,6 @@
 * This page explains the parameters in the config.json file
-* **Bold** = required, _Italic_ = optional
+* **Bold** = required
+* _Italic_ = optional
 
 # InputFile
 * FilePath: enter the file name, e.g. "sample issues2.xlsx"
