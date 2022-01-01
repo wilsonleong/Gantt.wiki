@@ -17,7 +17,12 @@ This module handles the following:
 <br>
 <br>`get_data(cfg)`
 <br>This function loads the project data from the input file based on the config JSON file.
-
+<br>
+<br>`preprocess_data(cfg, df)`
+<br>This function prepares the project data for the chart.
+<br>
+<br>`filter_agg_data(cfg, df)`
+<br>This function filters and aggregates the data based on the config, if applicable.
 
 
 ## chart.py
