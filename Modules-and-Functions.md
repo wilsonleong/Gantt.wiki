@@ -8,8 +8,8 @@ This module runs the main application. The process goes like this:
 
 ## data.py
 This module handles the processing & manipulation of the input data.
-`get_cfg(cfg_file_path)`
-This function reads from the config `JSON` file.
+<br>`get_cfg(cfg_file_path)`
+<br>This function reads from the config `JSON` file.
 
 ## chart.py
 x
