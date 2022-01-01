@@ -24,6 +24,8 @@ This module handles the following:
 <br>`filter_agg_data(cfg, df)`
 <br>This function filters and aggregates the data based on the config, if applicable.
 
-
 ## chart.py
-x
+This function generates the gantt chart based on the configurations and the input file.
+<br>
+<br>`generate_gantt(cfg, df2)`
+This function plots the gantt chart and saves it as a PNG file.
