@@ -20,7 +20,7 @@ This script generates a Gantt chart for timelines and roadmapping based on the l
 
 ## Example Output
 ### Backlog (dummy project issues data)
-![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue1_Roadmap.png)
+![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
 ### Product Roadmap (based on the same set of dummy project issues data in the backlog above)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
