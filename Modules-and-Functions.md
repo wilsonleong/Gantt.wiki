@@ -28,4 +28,4 @@ This module handles the following:
 This function generates the gantt chart based on the configurations and the input file.
 <br>
 <br>`generate_gantt(cfg, df2)`
-This function plots the gantt chart and saves it as a PNG file.
+<br>This function plots the gantt chart and saves it as a PNG file.
