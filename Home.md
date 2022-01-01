@@ -8,4 +8,4 @@ https://github.com/wilsonleong/Gantt/projects/1
 https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart
 
 ### Modules and Functions
-(to be completed) 
+https://github.com/wilsonleong/Gantt/wiki/Modules-and-Functions
