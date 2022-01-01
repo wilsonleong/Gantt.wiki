@@ -13,6 +13,7 @@ This script generates a Gantt chart for timelines and roadmapping based on the l
 ## Links
 * To generate your own gantt chart using my repository, click [here](https://github.com/wilsonleong/Gantt/wiki/How-to-generate-your-own-gantt-chart).
 * View the project [Kanban Board](https://github.com/wilsonleong/Gantt/projects/1)
+* [Modules and Functions explained](https://github.com/wilsonleong/Gantt/wiki/Modules-and-Functions)
 
 ### Product Roadmap (dummy data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
