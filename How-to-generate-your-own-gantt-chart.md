@@ -1,3 +1,5 @@
+#Gantt #ProjectManagement #Roadmap #Timeline #Python #pandas #matplotlib
+
 # Steps
 To generate the gantt chart using your own input file, the column names need to be defined, and the chart configurations are customisable. Follow these steps:
 1. Download the files from my repository: https://github.com/wilsonleong/Gantt
