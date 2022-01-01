@@ -12,8 +12,7 @@ This module handles the following:
 * pre-processing the input data
 * filtering & aggregating the input data
 
-<br>
-<br>`get_cfg(cfg_file_path)`
+`get_cfg(cfg_file_path)`
 <br>This function reads the configurations from the `JSON` file.
 <br>
 <br>`get_data(cfg)`
