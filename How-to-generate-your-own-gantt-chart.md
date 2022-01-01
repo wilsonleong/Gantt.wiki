@@ -48,7 +48,7 @@ This section configures the filtering of rows in the input file, if applicable.
 This subsection configures how to aggregate the data, if applicable. The `Start Date`, `End Date`, and `Percentage Completed` columns will be aggregated, and the task name will be taken from the field to be aggregated by.
 
 **Before aggregation**
-![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue1_Roadmap.png)
+![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
 **Aggregated**
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_roadmap.png)
