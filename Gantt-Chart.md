@@ -15,10 +15,11 @@ This script generates a Gantt chart for timelines and roadmapping based on the l
 * View the project [Kanban Board](https://github.com/wilsonleong/Gantt/projects/1)
 * [Modules and Functions explained](https://github.com/wilsonleong/Gantt/wiki/Modules-and-Functions)
 
+## Example Output
+
 ### Product Roadmap (dummy data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/SampleIssue2_Roadmap.png)
 
-## Example Output
 ### Backlog (dummy project issues data)
 ![](https://github.com/wilsonleong/Gantt/blob/main/output/output_backlog.png)
 
