@@ -10,7 +10,12 @@ This module runs the main application. The process goes like this:
 This module handles the processing & manipulation of the input data.
 <br>
 <br>`get_cfg(cfg_file_path)`
-<br>This function reads from the config `JSON` file.
+<br>This function reads the configurations from the `JSON` file.
+<br>
+<br>`get_data(cfg)`
+<br>This function loads the project data from the input file based on the config JSON file.
+
+
 
 ## chart.py
 x
