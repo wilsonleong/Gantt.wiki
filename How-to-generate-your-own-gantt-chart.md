@@ -64,6 +64,14 @@ This section configures the output chart.
 * **XAxisMajor_NoOfDays**: The number of days where a subtle vertical line is drawn. Default value is `7`.
 * **YAxisDisplayText**: Defines whether to display task name in the Y axis. Enter `true` or `false`.
 
+### QuarterSeparators
+This subsection configures whether to plot a line to separate between Q1, Q2, Q3 and Q4.
+* **IsActive**: Configures whether to display the defined separators on the chart. Enter `true` or `false`.
+* **LineStyle**: Line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
+* **Colour**: Colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
+* **LineWidth**: Line width, e.g. `0.5`.
+* **Alpha**: Transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
+
 ### RowRef1, RowRef2
 This subsection configures the display of Reference Date 1 / 2, or the `Ref1_Date` / `Ref2_date` column as defined in the InputFile section above.
 * **IsActive**: Configures whether to display the defined Reference Date in the row on the chart. Enter `true` or `false`.
