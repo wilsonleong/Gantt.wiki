@@ -67,7 +67,7 @@ This section configures the output chart.
 ### QuarterSeparators
 This subsection configures whether to plot a line to separate between Q1, Q2, Q3 and Q4 in the gantt chart.
 * **IsActive**: Configures whether to display the defined separators on the chart. Enter `true` or `false`.
-* **LineStyle**: Line style, e.g. `":"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
+* **LineStyle**: Line style, e.g. `"solid"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
 * **Colour**: Colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
 * **LineWidth**: Line width, e.g. `0.5`.
 * **Alpha**: Transparency ratio between `0` to `1`, e.g. `0.5` for 50% transparency.
