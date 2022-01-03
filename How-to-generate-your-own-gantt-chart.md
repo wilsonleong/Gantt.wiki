@@ -65,7 +65,7 @@ This section configures the output chart.
 * **YAxisDisplayText**: Defines whether to display task name in the Y axis. Enter `true` or `false`.
 
 ### QuarterSeparators
-This subsection configures whether to plot a line to separate between Q1, Q2, Q3 and Q4 in the gantt chart.
+This subsection configures whether to plot a line to separate between Q1, Q2, Q3 and Q4 in the gantt chart. The font size and positioning goes by the configurations in `ChartRefLine` below.
 * **IsActive**: Configures whether to display the defined separators on the chart. Enter `true` or `false`.
 * **LineStyle**: Line style, e.g. `"solid"`. See https://matplotlib.org/stable/gallery/lines_bars_and_markers/linestyles.html for the full list.
 * **Colour**: Colour of the line, e.g. `"black"`. See https://matplotlib.org/stable/tutorials/colors/colors.html for the full list.
